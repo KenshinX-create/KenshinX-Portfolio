@@ -330,7 +330,7 @@ width: 100%;
 
 .service{
 background-color: #272727;
-  background-image: url('BGX.png');
+  background-image: url('images/BGX.png');
   background-size: 300px;
   background-repeat: repeat;
 
@@ -534,7 +534,7 @@ button:hover {
 
 .Animation{
   background-color: #272727;
-  background-image: url('BGX.png');
+  background-image: url('images/BGX.png');
   background-size: 300px;
   background-repeat: repeat;
 }
