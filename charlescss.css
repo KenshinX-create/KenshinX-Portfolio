@@ -1,0 +1,635 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+  
+}
+
+html{
+height: 100%;
+ overflow: hidden;
+}
+body{
+min-height: 100%;
+
+overflow: hidden;
+
+}
+
+nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: #000000 transparent ;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  height: 70px;
+  width: 100%;
+  position: absolute;
+  
+}
+
+.navcontrol{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 70%;
+  margin: auto;
+  
+  }
+
+  .menu-icon #menu{
+    margin: auto;
+    display: none;
+  }
+  .menu-icon img{
+    width: 40px;
+    height: 40px;
+    
+}
+
+  nav .navcontrol{
+    justify-content: space-between;
+  }
+
+.leftnavcontrol {
+    display: flex;
+    justify-content: space-evenly;
+    max-height: 70px;
+    height: 100%;
+    
+    }
+    .leftnavcontrol .navigation{
+     margin: auto;
+      padding: 10px;
+      
+    }
+    
+   
+    
+/*@Media test for Nav*/
+
+@media (max-width:600px){
+
+ .navcontrol{
+  width: 90%;
+ }
+
+ .navcontrol .centerlogo{
+  flex-grow: 0;
+  max-width: 0;
+  
+}
+
+  .navcontrol .leftnavcontrol{
+
+  position: absolute;
+  top: 70px;
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  text-align: left;
+  background: #0e0e0e ;
+  gap: 0;
+  overflow: hidden;
+  width: 25%;
+  
+  }
+
+  .leftnavcontrol .navigation{
+    
+    padding: 10px;
+  }
+  
+  .leftnavcontrol .navigation a{
+    padding: 20px;
+    border-bottom:0;
+  }
+  .leftnavcontrol .navigation{
+    margin: 1px;
+    padding: 1px;
+  }
+
+  .menu-icon #menu{
+    
+    display: block;
+  }
+  #menulist{
+    transition: all 0.5s;
+  }
+  
+  
+    .leftnavcontrol .navigation a:hover{
+    color: #ff4444;
+    font-weight: 700;
+    border: 1px solid white;
+    }
+
+
+}
+
+
+
+
+
+.centerlogo{
+  flex-grow: 1;
+  max-width: 33.33%;
+}
+    
+.navcontrolright{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.logo{
+
+width: 100%;
+height: 100%;
+max-width: 100px;
+
+
+}
+
+.navigation, .nav-contact{
+padding-top: 10px;
+}
+
+.navigation a{
+display: block;
+color: white ;
+border-bottom:1px solid white ;
+}
+.navigation a:hover{
+color: #ff4444;
+font-weight: 700;
+border: 0;
+}
+
+.nav-contact a img{
+opacity: 1;
+}
+
+.nav-contact a img:hover{
+opacity: 0.3;
+}
+
+.navigation{
+margin: 10px;
+}
+
+.navcontrolright .nav-contact img{
+width: 100%;
+max-width: 35px;
+}
+
+
+
+nav a{
+  text-decoration: none;
+  color: white;
+}
+
+
+
+
+.container{
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100%;
+  height: 64rem;
+   
+}
+
+section{
+  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  scroll-snap-align: start;
+
+  
+}
+
+.about{
+  background-color: rgb(34, 34, 34);
+}
+
+
+.about-container{
+display: flex;
+justify-content: space-between;
+width: 70%;
+max-width: 1536px;
+max-height: 600px;
+height: 100%;
+padding-top: 0px;
+font-size: 0.78vw;
+
+}
+
+/*For About Countainer for Home*/
+@media (min-width:1020px){
+
+  .about-container{
+    font-size: 6px;
+  }
+
+}
+
+
+
+.about-info{
+width: 60%;
+height: 100%;
+
+color: white;
+vertical-align: left;
+justify-content: center ;
+float: left;
+
+}
+
+
+
+.about-info .name{
+font-size: 40px;
+color: rgb(255, 78, 78);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.about-info .type{
+
+font-size: 25px;
+
+}
+
+
+.about-info p,h3{
+font-weight: 700;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 3em;
+}
+
+.about-img{
+  display: flex;
+justify-content: center;
+width: 30%;
+max-height:100%;
+vertical-align: middle;
+float: right;
+
+}
+
+
+.about-img img{
+border-radius: 10px ;
+width: 100%;
+  border-right: 10px double rgb(255, 78, 78);
+  border-bottom: 10px solid rgb(255, 78, 78);
+  padding-right: 20px;
+  padding-bottom: 20px;
+}
+
+/* About Container Media */
+
+@media (max-width:600px) {
+
+  .about .about-container{
+    
+    flex-wrap: wrap;
+  max-height: 640px;
+  min-height: 400px;
+  height: 100%;
+   width: 90%;
+   
+   justify-content: center;
+  }
+  .about .about-container .about-info .name{
+    font-size: 1.5em;
+  }
+  .about .about-container .about-info{
+    max-height: 40%;
+    width: 90%;
+    
+  }
+  .about .about-container .about-img{
+    max-height: 60%;
+    width: 100%;
+ 
+
+  } 
+   .about .about-container .about-img img{
+    width: 50%;
+    
+  }
+
+}
+
+
+
+.service{
+background-color: #272727;
+  background-image: url('BGX.png');
+  background-size: 300px;
+  background-repeat: repeat;
+
+}
+
+.myservice{
+
+width: 100%;
+min-width: 200px;
+max-width: 1300px;
+height: 100%;
+max-height: 700px;
+display: flex;
+flex-wrap: wrap;
+font-size: 0.78vw;
+}
+
+.servicerow{
+background-color: #1c1e22;
+float: left;
+width: 29.8%;
+border: 2px solid rgb(255, 78, 78);
+margin: 20px;
+height: 100%;
+max-height: 600px;
+
+
+}
+
+.servicerow p{
+
+font-size: 30px;
+font-weight: 700;
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+justify-content: center;
+padding: 10px;
+color: white;
+
+}
+.servicerow ul{
+padding: 10px;
+
+
+}
+
+
+.servicerow ul li{
+display: flex;
+justify-content: center;
+list-style-type: none;
+font-size: 15px;
+padding: 5px;
+font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+color: white;
+}
+
+.myservice img{
+width: 100%;
+max-width: 300px;
+margin-left: 10%;
+}
+
+.servicerow p{
+
+vertical-align: middle;
+}
+
+@media (max-width:600px){
+  .myservice{
+    width: 90%;
+    justify-content: center;
+    font-size: 8px;
+
+  }
+  .myservice .servicerow{
+    height: 50%;
+    margin: 1%;
+    
+  }
+  .myservice .servicerow ul li,p{
+    font-size: 1.5em;
+    
+  }
+  .myservice .servicerow img{
+    
+display: none;
+    }
+    .myservice .servicerow p{
+      font-size: 3em;
+      padding-top: 20%;
+      
+    }
+}
+
+
+button:hover span {
+  width: 100%;
+}
+
+button:hover {
+  border: none;
+}
+
+
+.gallery {
+  
+  background: rgb(34, 34, 34);
+  
+  
+}
+
+.galleryslider {
+  padding: 0 10vw;
+  display: flex;
+  position: relative;
+  overflow-x: auto;
+  
+  scroll-behavior: smooth;
+}
+
+.galleryslider::-webkit-scrollbar {
+  display: none;
+}
+
+.galholder {
+  flex: 0 0 auto;
+  width: 400px;
+  height: 650px;
+  margin-right: 40px;
+}
+
+.galimg {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+}
+
+.galthumb{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+.galholder:hover .card-btn {
+  opacity: 1;
+}
+
+
+
+
+
+.prebtn,
+.nxtbtn {
+  
+  border: none;
+  width: 10vw;
+  max-width: 40px;
+  height: 100%;
+  border-radius: 10px;
+  max-height: 40px;
+  position: relative;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  opacity: 60%;
+  border: 2px solid black;
+  
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  z-index: 8;
+}
+
+
+.prebtn {
+  left: 10%;
+  transform: rotate(180deg);
+}
+
+.nxtbtn {
+  right: -85%;
+ 
+}
+
+.prebtn img,
+.nxtbtn img {
+  opacity: 0.2;
+}
+
+.prebtn:hover img,
+.nxtbtn:hover img {
+  opacity: 1;
+}
+
+.Animation{
+  background-color: #272727;
+  background-image: url('BGX.png');
+  background-size: 300px;
+  background-repeat: repeat;
+}
+
+
+.vid-container .anivideo{
+width: 100%;
+max-width: 1000px;
+height: 100%;
+overflow: hidden;
+border: 2px solid black;
+box-shadow: 0 0 10px black;
+}
+
+/* Resume*/
+
+.Resume{
+  background: rgb(34, 34, 34);
+}
+
+.resume_holder{
+width: 100%;
+max-width: 1000px;
+vertical-align: middle;
+justify-content: center;
+font-size: 0.78vw;
+}
+.resume_holder ul li{
+list-style-type: none;
+}
+.resume_holder h3{
+
+    font-size: 20px;
+    color: rgb(255, 78, 78);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 5px;
+  
+}
+
+.resume_holder p, li{
+  padding: 2px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.Skills{
+color: white;
+}
+
+.experience li{
+  
+
+    color: white;
+   
+}
+
+.experience h5{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: white;
+  font-size: 15px;
+}
+.experience p{
+  
+  color: white;
+
+}
+
+.Skills {
+padding-left: 10%;
+width: 50%;
+max-width: 400px;
+float: left;
+
+}
+
+.experience {
+padding-left: 10%;
+float: left;
+width: 50%;
+max-width: 400px;
+}
+@media (max-width:600px){
+  .resume_holder{
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    font-size: 6px;
+    max-height: 800px;
+    min-height: 600px;
+    
+  }
+  .resume_holder .experience ul li,p{
+    font-size: 3em;
+  }
+  .resume_holder .Skills ul li,h3{
+    font-size: 3em;
+  }
+}
